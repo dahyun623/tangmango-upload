@@ -21,17 +21,17 @@
 <ul>
 <li>연결된 유튜브 채널의 이름과 채널 번호</li>
 <li>채널에 최근 올라간 영상의 제목, 날짜, 영상 번호</li>
-<li>이 프로그램이 올린 영상의 제목, 설명글, 공개 상태, 처리 결과</li>
+<li>이 프로그램이 올린 영상의 제목, 설명글, 공개 상태, 공개 시각, 처리 결과, 지워졌는지 여부</li>
 </ul>
 <p>구글 비밀번호, 이메일, 연락처, 시청 기록, 시청자 정보는 읽지 않습니다.</p>
 
 <h2>쓰는 곳</h2>
-<p>영상을 올리고, 맞는 채널인지 확인하고, 같은 영상을 두 번 올리지 않고, 비공개로 올린 영상이 공개됐는지 확인하는 데만 씁니다. 광고, 판매, 분석, AI 학습에 쓰지 않습니다.</p>
+<p>영상을 올리고, 맞는 채널인지 확인하고, 같은 영상을 두 번 올리지 않고, 올린 영상이 정한 시각에 공개됐는지, 지워지거나 비공개로 바뀌지 않았는지 확인하는 데만 씁니다. 광고, 판매, 분석, AI 학습에 쓰지 않습니다.</p>
 
 <h2>저장하는 곳</h2>
 <ul>
-<li><b>운영자의 PC:</b> 구글 로그인 열쇠(토큰), 채널 번호, 올린 영상의 번호와 제목, 올린 시각과 상태. 열쇠는 운영자의 사용자 폴더에 두고 다른 곳으로 보내지 않습니다. 구글에 로그인을 확인할 때만 씁니다.</li>
-<li><b>운영자의 비공개 GitHub 저장소:</b> 올린 영상의 제목, 상태, 주소. 운영자의 휴대폰 앱에 보여 주는 데 씁니다.</li>
+<li><b>운영자의 PC:</b> 구글 로그인 열쇠(토큰), 채널 번호, 올린 영상의 번호와 제목, 올린 시각과 공개 시각, 상태. 열쇠는 운영자의 사용자 폴더에 두고 다른 곳으로 보내지 않습니다. 구글에 로그인을 확인할 때만 씁니다.</li>
+<li><b>운영자의 비공개 GitHub 저장소:</b> 올린 영상의 제목, 상태, 공개 시각, 주소. 운영자의 휴대폰 앱에 보여 주는 데 씁니다.</li>
 <li><b>운영자가 쓰는 AI 도구(Claude)의 작업 기록:</b> 채널 이름, 영상 제목, 주소, 처리 결과가 남을 수 있습니다. 로그인 열쇠는 보내지 않습니다.</li>
 </ul>
 <p>이 밖에는 누구에게도 정보를 넘기거나 팔지 않습니다.</p>
@@ -53,9 +53,9 @@
 <div lang="en">
 <p>tangmango upload is used by one person, the owner of the YouTube channel "탕망고". It uses YouTube API Services; see the <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a>.</p>
 <ul>
-<li><b>Data accessed:</b> the connected channel's name and ID, the titles, dates and IDs of its recent uploads, and the title, description, privacy status and processing status of videos this program uploads.</li>
-<li><b>Use:</b> only to upload the owner's videos, confirm the right channel, avoid duplicate uploads, and check whether a video uploaded as private has been made public. Never for advertising, sale, analytics or AI training.</li>
-<li><b>Storage and sharing:</b> login tokens and upload records stay on the owner's PC. Video titles, status and links are also kept in the owner's private GitHub repository and may appear in the work log of the AI tool the owner uses (Claude). Tokens are never shared.</li>
+<li><b>Data accessed:</b> the connected channel's name and ID, the titles, dates and IDs of its recent uploads, and the title, description, privacy status, publish time and processing status of videos this program uploads, and whether they have been deleted.</li>
+<li><b>Use:</b> only to upload the owner's videos, confirm the right channel, avoid duplicate uploads, and check that uploaded videos went public on time and have not been deleted or made private. Never for advertising, sale, analytics or AI training.</li>
+<li><b>Storage and sharing:</b> login tokens and upload records stay on the owner's PC. Video titles, status, publish times and links are also kept in the owner's private GitHub repository and may appear in the work log of the AI tool the owner uses (Claude). Tokens are never shared.</li>
 <li><b>Deletion:</b> access can be revoked at any time on the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>. After that, the tokens and YouTube data on the PC are deleted within 7 days.</li>
 <li><b>Contact:</b> <a href="https://github.com/dahyun623/tangmango-upload/issues">GitHub issues</a>.</li>
 </ul>
